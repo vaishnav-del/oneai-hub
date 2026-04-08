@@ -1,0 +1,28 @@
+# Environments
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# Dependencies
+node_modules/
+backend/__pycache__/
+frontend/node_modules/
+
+# OS/IDEs
+.DS_Store
+.vscode/
+.idea/
+
+# Backend specific
+backend/*.db
+backend/error.log
+test_output.txt
+
+# Frontend specific
+frontend/build/
+frontend/.eslintcache
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
